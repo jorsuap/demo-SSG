@@ -6,8 +6,7 @@
     "start": "ng serve",
     "build:prerender": "NODE_TLS_REJECT_UNAUTHORIZED=0 ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test",
-    "serve:ssr:demo-SSG": "node dist/demo-ssg/server/server.mjs"
+    "test": "ng test"
   },
   "private": true,
   "dependencies": {
